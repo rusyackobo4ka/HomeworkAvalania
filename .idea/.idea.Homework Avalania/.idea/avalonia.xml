@@ -4,7 +4,10 @@
     <option name="projectPerEditor">
       <map>
         <entry key="HomeWork1-Directory/MainWindow.axaml" value="HomeWork1-Directory/HomeWork1-Directory.csproj" />
+        <entry key="Homework2 convertor/MainWindow.axaml" value="Homework2 convertor/Homework2 convertor.csproj" />
         <entry key="TestApp/MainWindow.axaml" value="TestApp/TestApp.csproj" />
+        <entry key="homework2 convert/App.axaml" value="homework2 convert/homework2 convert.csproj" />
+        <entry key="homework2 convert/Views/MainWindow.axaml" value="homework2 convert/homework2 convert.csproj" />
       </map>
     </option>
   </component>

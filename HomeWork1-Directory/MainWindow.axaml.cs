@@ -17,8 +17,6 @@ public partial class MainWindow : Window
     {
         InitializeComponent();
         InstializeRusEngDir();
-        
-        
     }
     
     private void InstializeRusEngDir()
@@ -60,15 +58,10 @@ public partial class MainWindow : Window
                 {
                     TextBlockEnglandWord.Text = string.Empty;
                 }
-                
-            
         }
         else
         {
             TextBlockHint.Text = "Начните вводить текст";
         }
-
-        
-
     }
 }
