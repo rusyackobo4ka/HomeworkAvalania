@@ -8,6 +8,8 @@
         <entry key="TestApp/MainWindow.axaml" value="TestApp/TestApp.csproj" />
         <entry key="homework2 convert/App.axaml" value="homework2 convert/homework2 convert.csproj" />
         <entry key="homework2 convert/Views/MainWindow.axaml" value="homework2 convert/homework2 convert.csproj" />
+        <entry key="homework3 to-do-list/App.axaml" value="homework3 to-do-list/homework3 to-do-list.csproj" />
+        <entry key="homework3 to-do-list/MainWindow.axaml" value="homework3 to-do-list/homework3 to-do-list.csproj" />
       </map>
     </option>
   </component>
